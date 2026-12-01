@@ -1,0 +1,24 @@
+{
+  "label_check": {
+    "candidates": 6500,
+    "agreeing": 3852,
+    "agreement_rate": 0.5926
+  },
+  "synthetic_cleaning": {
+    "dataset": "synthetic",
+    "input_rows": 3852,
+    "dropped_invalid_or_length": 1,
+    "dropped_conflicting_labels": 0,
+    "dropped_duplicates": 0,
+    "output_rows": 3851
+  },
+  "real_cleaning": {
+    "dataset": "real",
+    "input_rows": 38307,
+    "dropped_invalid_or_length": 3,
+    "dropped_conflicting_labels": 5,
+    "dropped_duplicates": 20190,
+    "output_rows": 18109
+  },
+  "leakage_overlap_removed": 0
+}

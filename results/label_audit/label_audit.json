@@ -1,0 +1,12 @@
+{
+  "rows": 18109,
+  "overall_agreement": 0.5395,
+  "rule_consistent_rows": 9769,
+  "per_class_agreement": {
+    "union_based": 0.9902,
+    "error_based": 0.0088,
+    "boolean_based": 0.5489,
+    "time_based": 0.9334,
+    "out_of_band": 0.0073
+  }
+}

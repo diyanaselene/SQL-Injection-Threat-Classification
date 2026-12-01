@@ -1,0 +1,19 @@
+{
+  "generator": "llama3",
+  "samples_per_class": 1000,
+  "real_test": {
+    "n": 18109,
+    "accuracy": 0.6698,
+    "macro_f1": 0.5566
+  },
+  "real_rule_consistent": {
+    "n": 9769,
+    "accuracy": 0.9472,
+    "macro_f1": 0.633
+  },
+  "synthetic_val": {
+    "n": 719,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  }
+}

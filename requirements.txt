@@ -1,0 +1,15 @@
+# Python 3.10+ (tested on 3.13)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+xgboost>=2.0
+matplotlib>=3.7
+requests>=2.31
+jinja2>=3.1          # pandas table styling in notebooks 04/06
+# Jupyter
+jupyterlab>=4.0      # or: notebook>=7 / VS Code
+ipykernel>=6.0
+nbformat>=5.9
+nbconvert>=7.0       # for headless "run all" (see README)
+gradio>=4.0          # notebook 07 demo only

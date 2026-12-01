@@ -1,0 +1,6 @@
+label,union_based,error_based,boolean_based,time_based,out_of_band,<no rule>
+union_based,3750,1,8,1,0,27
+error_based,0,4,139,210,0,100
+boolean_based,0,1578,4106,666,475,656
+time_based,0,0,11,1877,0,123
+out_of_band,0,30,1948,1152,32,1215

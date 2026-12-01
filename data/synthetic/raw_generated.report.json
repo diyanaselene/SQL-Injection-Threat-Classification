@@ -1,0 +1,19 @@
+{
+  "backend": "ollama:llama3",
+  "output_file": "data/synthetic/raw_generated.jsonl",
+  "target_candidates_per_class": 1300,
+  "candidates_per_class": {
+    "union_based": 1300,
+    "error_based": 1300,
+    "boolean_based": 1300,
+    "time_based": 1300,
+    "out_of_band": 1300
+  },
+  "calls_this_run": {
+    "out_of_band": 18
+  },
+  "backend_stats": {
+    "http_error_or_timeout": 3,
+    "ok": 18
+  }
+}
